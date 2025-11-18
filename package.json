@@ -1,0 +1,13 @@
+{
+  "name": "less-exercise",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "less:build": "lessc less/main.less main.css",
+    "less:watch": "chokidar \"less/**/*.less\" -c \"npx lessc less/main.less main.css\""
+  },
+  "devDependencies": {
+    "less": "^4.2.0",
+    "chokidar-cli": "^3.0.0"
+  }
+}

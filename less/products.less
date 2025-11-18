@@ -1,0 +1,31 @@
+// grid, cards, botão
+.products {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 32.66%);
+    column-gap: @gapCol;
+    row-gap: @gapRow;
+    width: 100%;
+}
+
+.product-item {
+    img {
+    width: 100%;
+    border-radius: @radius;
+    }
+}
+
+.product-button {
+    display: block;
+    background-color: @colors[accent];
+    color: @colors[white];
+    text-align: center;
+    padding: 8px 0;
+    border-radius: 8px;
+    margin-top: 8px;
+    text-decoration: none;
+
+&:hover {
+    background-color: @colors[accentHover];
+    }
+}
